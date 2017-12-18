@@ -1,4 +1,4 @@
-# Information Sources and Ideas
+# Information Sources
 ## 1. Ergast API
       - Race Schedule
       - Race Results with pit stops data
